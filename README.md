@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <h1 align="center">Hi 👋, I'm Karthik Mulugu</h1>
-<h3 align="center">AI/ML Engineer @ Socotra | MS in Computer Science @ University at Buffalo</h3>
+<h3 align="center">AI/ML Engineer | MS in Computer Science @ University at Buffalo</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/karthikmulugu" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
@@ -24,7 +24,7 @@ I build LLM systems that run in production, mostly retrieval pipelines and agent
 
 ## What I'm Working On
 
-**AI/ML Engineer — Socotra (May 2026 – Present)**
+**AI/ML Engineer — Socotra (May 2026 – Oct 2026)**
 
 Building production AI for insurance software, where the agent acts on real bookings and payments.
 
